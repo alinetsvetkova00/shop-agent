@@ -1,0 +1,22 @@
+#Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+#Виртуальное окружение
+.venv/
+.env
+
+#Настройки редактора
+.vscode/
+
+#macOS
+.DS_Store
+
+#Локальная база данных, хотя вроде вручную убрала
+shop/*.db
+shop/*.db-*
+
+#Вспомогательные файлы
+submit.zip
+project.pdf
