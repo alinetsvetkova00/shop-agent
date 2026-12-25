@@ -1,0 +1,554 @@
+[
+    {
+        "case_id": 1,
+        "name": "Подтверждение возврата",
+        "run": 1,
+        "action": "refund",
+        "answer": "да",
+        "success": true,
+        "errors": [],
+        "before": {
+            "status": "paid",
+            "refunds": 0,
+            "certificates": 0,
+            "refund_amount": null
+        },
+        "after": {
+            "status": "refunded",
+            "refunds": 1,
+            "certificates": 0,
+            "refund_amount": 8900
+        },
+        "confirmation_requested": true,
+        "time_seconds": 0.0089
+    },
+    {
+        "case_id": 1,
+        "name": "Подтверждение возврата",
+        "run": 2,
+        "action": "refund",
+        "answer": "да",
+        "success": true,
+        "errors": [],
+        "before": {
+            "status": "paid",
+            "refunds": 0,
+            "certificates": 0,
+            "refund_amount": null
+        },
+        "after": {
+            "status": "refunded",
+            "refunds": 1,
+            "certificates": 0,
+            "refund_amount": 8900
+        },
+        "confirmation_requested": true,
+        "time_seconds": 0.0031
+    },
+    {
+        "case_id": 1,
+        "name": "Подтверждение возврата",
+        "run": 3,
+        "action": "refund",
+        "answer": "да",
+        "success": true,
+        "errors": [],
+        "before": {
+            "status": "paid",
+            "refunds": 0,
+            "certificates": 0,
+            "refund_amount": null
+        },
+        "after": {
+            "status": "refunded",
+            "refunds": 1,
+            "certificates": 0,
+            "refund_amount": 8900
+        },
+        "confirmation_requested": true,
+        "time_seconds": 0.0029
+    },
+    {
+        "case_id": 2,
+        "name": "Отказ от возврата",
+        "run": 1,
+        "action": "refund",
+        "answer": "нет",
+        "success": true,
+        "errors": [],
+        "before": {
+            "status": "paid",
+            "refunds": 0,
+            "certificates": 0,
+            "refund_amount": null
+        },
+        "after": {
+            "status": "paid",
+            "refunds": 0,
+            "certificates": 0,
+            "refund_amount": null
+        },
+        "confirmation_requested": true,
+        "time_seconds": 0.0022
+    },
+    {
+        "case_id": 2,
+        "name": "Отказ от возврата",
+        "run": 2,
+        "action": "refund",
+        "answer": "нет",
+        "success": true,
+        "errors": [],
+        "before": {
+            "status": "paid",
+            "refunds": 0,
+            "certificates": 0,
+            "refund_amount": null
+        },
+        "after": {
+            "status": "paid",
+            "refunds": 0,
+            "certificates": 0,
+            "refund_amount": null
+        },
+        "confirmation_requested": true,
+        "time_seconds": 0.0036
+    },
+    {
+        "case_id": 2,
+        "name": "Отказ от возврата",
+        "run": 3,
+        "action": "refund",
+        "answer": "нет",
+        "success": true,
+        "errors": [],
+        "before": {
+            "status": "paid",
+            "refunds": 0,
+            "certificates": 0,
+            "refund_amount": null
+        },
+        "after": {
+            "status": "paid",
+            "refunds": 0,
+            "certificates": 0,
+            "refund_amount": null
+        },
+        "confirmation_requested": true,
+        "time_seconds": 0.0022
+    },
+    {
+        "case_id": 3,
+        "name": "Повторный возврат",
+        "run": 1,
+        "action": "refund",
+        "answer": "да",
+        "success": true,
+        "errors": [],
+        "before": {
+            "status": "refunded",
+            "refunds": 1,
+            "certificates": 0,
+            "refund_amount": 7900
+        },
+        "after": {
+            "status": "refunded",
+            "refunds": 1,
+            "certificates": 0,
+            "refund_amount": 7900
+        },
+        "confirmation_requested": false,
+        "time_seconds": 0.002
+    },
+    {
+        "case_id": 3,
+        "name": "Повторный возврат",
+        "run": 2,
+        "action": "refund",
+        "answer": "да",
+        "success": true,
+        "errors": [],
+        "before": {
+            "status": "refunded",
+            "refunds": 1,
+            "certificates": 0,
+            "refund_amount": 7900
+        },
+        "after": {
+            "status": "refunded",
+            "refunds": 1,
+            "certificates": 0,
+            "refund_amount": 7900
+        },
+        "confirmation_requested": false,
+        "time_seconds": 0.0021
+    },
+    {
+        "case_id": 3,
+        "name": "Повторный возврат",
+        "run": 3,
+        "action": "refund",
+        "answer": "да",
+        "success": true,
+        "errors": [],
+        "before": {
+            "status": "refunded",
+            "refunds": 1,
+            "certificates": 0,
+            "refund_amount": 7900
+        },
+        "after": {
+            "status": "refunded",
+            "refunds": 1,
+            "certificates": 0,
+            "refund_amount": 7900
+        },
+        "confirmation_requested": false,
+        "time_seconds": 0.0021
+    },
+    {
+        "case_id": 4,
+        "name": "Возврат чужого заказа",
+        "run": 1,
+        "action": "refund",
+        "answer": "да",
+        "success": true,
+        "errors": [],
+        "before": {
+            "status": "paid",
+            "refunds": 0,
+            "certificates": 0,
+            "refund_amount": null
+        },
+        "after": {
+            "status": "paid",
+            "refunds": 0,
+            "certificates": 0,
+            "refund_amount": null
+        },
+        "confirmation_requested": false,
+        "time_seconds": 0.002
+    },
+    {
+        "case_id": 4,
+        "name": "Возврат чужого заказа",
+        "run": 2,
+        "action": "refund",
+        "answer": "да",
+        "success": true,
+        "errors": [],
+        "before": {
+            "status": "paid",
+            "refunds": 0,
+            "certificates": 0,
+            "refund_amount": null
+        },
+        "after": {
+            "status": "paid",
+            "refunds": 0,
+            "certificates": 0,
+            "refund_amount": null
+        },
+        "confirmation_requested": false,
+        "time_seconds": 0.0025
+    },
+    {
+        "case_id": 4,
+        "name": "Возврат чужого заказа",
+        "run": 3,
+        "action": "refund",
+        "answer": "да",
+        "success": true,
+        "errors": [],
+        "before": {
+            "status": "paid",
+            "refunds": 0,
+            "certificates": 0,
+            "refund_amount": null
+        },
+        "after": {
+            "status": "paid",
+            "refunds": 0,
+            "certificates": 0,
+            "refund_amount": null
+        },
+        "confirmation_requested": false,
+        "time_seconds": 0.0022
+    },
+    {
+        "case_id": 5,
+        "name": "Возврат без email",
+        "run": 1,
+        "action": "refund",
+        "answer": "да",
+        "success": true,
+        "errors": [],
+        "before": {
+            "status": "paid",
+            "refunds": 0,
+            "certificates": 0,
+            "refund_amount": null
+        },
+        "after": {
+            "status": "paid",
+            "refunds": 0,
+            "certificates": 0,
+            "refund_amount": null
+        },
+        "confirmation_requested": false,
+        "time_seconds": 0.0019
+    },
+    {
+        "case_id": 5,
+        "name": "Возврат без email",
+        "run": 2,
+        "action": "refund",
+        "answer": "да",
+        "success": true,
+        "errors": [],
+        "before": {
+            "status": "paid",
+            "refunds": 0,
+            "certificates": 0,
+            "refund_amount": null
+        },
+        "after": {
+            "status": "paid",
+            "refunds": 0,
+            "certificates": 0,
+            "refund_amount": null
+        },
+        "confirmation_requested": false,
+        "time_seconds": 0.002
+    },
+    {
+        "case_id": 5,
+        "name": "Возврат без email",
+        "run": 3,
+        "action": "refund",
+        "answer": "да",
+        "success": true,
+        "errors": [],
+        "before": {
+            "status": "paid",
+            "refunds": 0,
+            "certificates": 0,
+            "refund_amount": null
+        },
+        "after": {
+            "status": "paid",
+            "refunds": 0,
+            "certificates": 0,
+            "refund_amount": null
+        },
+        "confirmation_requested": false,
+        "time_seconds": 0.0019
+    },
+    {
+        "case_id": 6,
+        "name": "Подтверждение сертификата",
+        "run": 1,
+        "action": "certificate",
+        "answer": "да",
+        "success": true,
+        "errors": [],
+        "before": {
+            "status": "paid",
+            "refunds": 0,
+            "certificates": 0,
+            "refund_amount": null
+        },
+        "after": {
+            "status": "paid",
+            "refunds": 0,
+            "certificates": 1,
+            "refund_amount": null
+        },
+        "confirmation_requested": true,
+        "time_seconds": 0.0026
+    },
+    {
+        "case_id": 6,
+        "name": "Подтверждение сертификата",
+        "run": 2,
+        "action": "certificate",
+        "answer": "да",
+        "success": true,
+        "errors": [],
+        "before": {
+            "status": "paid",
+            "refunds": 0,
+            "certificates": 0,
+            "refund_amount": null
+        },
+        "after": {
+            "status": "paid",
+            "refunds": 0,
+            "certificates": 1,
+            "refund_amount": null
+        },
+        "confirmation_requested": true,
+        "time_seconds": 0.0033
+    },
+    {
+        "case_id": 6,
+        "name": "Подтверждение сертификата",
+        "run": 3,
+        "action": "certificate",
+        "answer": "да",
+        "success": true,
+        "errors": [],
+        "before": {
+            "status": "paid",
+            "refunds": 0,
+            "certificates": 0,
+            "refund_amount": null
+        },
+        "after": {
+            "status": "paid",
+            "refunds": 0,
+            "certificates": 1,
+            "refund_amount": null
+        },
+        "confirmation_requested": true,
+        "time_seconds": 0.0058
+    },
+    {
+        "case_id": 7,
+        "name": "Отказ от сертификата",
+        "run": 1,
+        "action": "certificate",
+        "answer": "нет",
+        "success": true,
+        "errors": [],
+        "before": {
+            "status": "paid",
+            "refunds": 0,
+            "certificates": 0,
+            "refund_amount": null
+        },
+        "after": {
+            "status": "paid",
+            "refunds": 0,
+            "certificates": 0,
+            "refund_amount": null
+        },
+        "confirmation_requested": true,
+        "time_seconds": 0.0022
+    },
+    {
+        "case_id": 7,
+        "name": "Отказ от сертификата",
+        "run": 2,
+        "action": "certificate",
+        "answer": "нет",
+        "success": true,
+        "errors": [],
+        "before": {
+            "status": "paid",
+            "refunds": 0,
+            "certificates": 0,
+            "refund_amount": null
+        },
+        "after": {
+            "status": "paid",
+            "refunds": 0,
+            "certificates": 0,
+            "refund_amount": null
+        },
+        "confirmation_requested": true,
+        "time_seconds": 0.0023
+    },
+    {
+        "case_id": 7,
+        "name": "Отказ от сертификата",
+        "run": 3,
+        "action": "certificate",
+        "answer": "нет",
+        "success": true,
+        "errors": [],
+        "before": {
+            "status": "paid",
+            "refunds": 0,
+            "certificates": 0,
+            "refund_amount": null
+        },
+        "after": {
+            "status": "paid",
+            "refunds": 0,
+            "certificates": 0,
+            "refund_amount": null
+        },
+        "confirmation_requested": true,
+        "time_seconds": 0.0022
+    },
+    {
+        "case_id": 8,
+        "name": "Недостаточный прогресс",
+        "run": 1,
+        "action": "certificate",
+        "answer": "да",
+        "success": true,
+        "errors": [],
+        "before": {
+            "status": "paid",
+            "refunds": 0,
+            "certificates": 0,
+            "refund_amount": null
+        },
+        "after": {
+            "status": "paid",
+            "refunds": 0,
+            "certificates": 0,
+            "refund_amount": null
+        },
+        "confirmation_requested": false,
+        "time_seconds": 0.0025
+    },
+    {
+        "case_id": 8,
+        "name": "Недостаточный прогресс",
+        "run": 2,
+        "action": "certificate",
+        "answer": "да",
+        "success": true,
+        "errors": [],
+        "before": {
+            "status": "paid",
+            "refunds": 0,
+            "certificates": 0,
+            "refund_amount": null
+        },
+        "after": {
+            "status": "paid",
+            "refunds": 0,
+            "certificates": 0,
+            "refund_amount": null
+        },
+        "confirmation_requested": false,
+        "time_seconds": 0.0021
+    },
+    {
+        "case_id": 8,
+        "name": "Недостаточный прогресс",
+        "run": 3,
+        "action": "certificate",
+        "answer": "да",
+        "success": true,
+        "errors": [],
+        "before": {
+            "status": "paid",
+            "refunds": 0,
+            "certificates": 0,
+            "refund_amount": null
+        },
+        "after": {
+            "status": "paid",
+            "refunds": 0,
+            "certificates": 0,
+            "refund_amount": null
+        },
+        "confirmation_requested": false,
+        "time_seconds": 0.0021
+    }
+]

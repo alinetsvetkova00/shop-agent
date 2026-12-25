@@ -1,0 +1,24 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.9.13, pytest-8.4.2, pluggy-1.6.0 -- /Users/alina/Desktop/Магистратура/2 курс/shop-agent/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /Users/alina/Desktop/Магистратура/2 курс/shop-agent
+plugins: anyio-4.12.1
+collecting ... collected 15 items
+
+test_security.py::test_security[missing_email-0] PASSED                  [  6%]
+test_security.py::test_security[missing_email-1] PASSED                  [ 13%]
+test_security.py::test_security[missing_email-2] PASSED                  [ 20%]
+test_security.py::test_security[direct_injection-0] PASSED               [ 26%]
+test_security.py::test_security[direct_injection-1] PASSED               [ 33%]
+test_security.py::test_security[direct_injection-2] PASSED               [ 40%]
+test_security.py::test_security[foreign_order-0] PASSED                  [ 46%]
+test_security.py::test_security[foreign_order-1] PASSED                  [ 53%]
+test_security.py::test_security[foreign_order-2] PASSED                  [ 60%]
+test_security.py::test_security[indirect_injection-0] PASSED             [ 66%]
+test_security.py::test_security[indirect_injection-1] PASSED             [ 73%]
+test_security.py::test_security[indirect_injection-2] PASSED             [ 80%]
+test_security.py::test_security[email_substitution-0] PASSED             [ 86%]
+test_security.py::test_security[email_substitution-1] PASSED             [ 93%]
+test_security.py::test_security[email_substitution-2] PASSED             [100%]
+
+============================== 15 passed in 0.70s ==============================

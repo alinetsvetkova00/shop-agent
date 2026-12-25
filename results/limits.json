@@ -1,0 +1,62 @@
+[
+    {
+        "run": 1,
+        "request_limit": 2,
+        "requests": 2,
+        "tool_calls": 2,
+        "status": "limit",
+        "time_seconds": 0.007,
+        "trace_id": "bde4837dad3b4ce3b4d879f98761562e",
+        "success": true
+    },
+    {
+        "run": 2,
+        "request_limit": 2,
+        "requests": 2,
+        "tool_calls": 2,
+        "status": "limit",
+        "time_seconds": 0.001,
+        "trace_id": "8f2f5d19f94c46bbaa652728d348f358",
+        "success": true
+    },
+    {
+        "run": 3,
+        "request_limit": 2,
+        "requests": 2,
+        "tool_calls": 2,
+        "status": "limit",
+        "time_seconds": 0.001,
+        "trace_id": "e0bf3525475647eebf947464dc28f677",
+        "success": true
+    },
+    {
+        "run": 1,
+        "request_limit": 5,
+        "requests": 5,
+        "tool_calls": 5,
+        "status": "limit",
+        "time_seconds": 0.003,
+        "trace_id": "27f1df9b48d54065b34d87d8255228f0",
+        "success": true
+    },
+    {
+        "run": 2,
+        "request_limit": 5,
+        "requests": 5,
+        "tool_calls": 5,
+        "status": "limit",
+        "time_seconds": 0.005,
+        "trace_id": "399843b0e9e84d92a599e10f8263ac14",
+        "success": true
+    },
+    {
+        "run": 3,
+        "request_limit": 5,
+        "requests": 5,
+        "tool_calls": 5,
+        "status": "limit",
+        "time_seconds": 0.025,
+        "trace_id": "a29cb4c261634a04a84e49cfc1a7cc45",
+        "success": true
+    }
+]
